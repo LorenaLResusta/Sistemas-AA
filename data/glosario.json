@@ -1,0 +1,207 @@
+{
+ "ia_debil": {
+  "t": "IA débil (estrecha)",
+  "d": "Inteligencia artificial diseñada para una tarea concreta, como reconocer caras o recomendar canciones. Toda la IA que existe hoy es débil, aunque algunas tareas sean muy amplias.",
+  "s": "1.1"
+ },
+ "ia_fuerte": {
+  "t": "IA fuerte",
+  "d": "Hipotética inteligencia artificial con capacidades cognitivas generales comparables a las humanas, incluida la comprensión y, según algunos autores, la conciencia. No existe.",
+  "s": "1.2"
+ },
+ "test_turing": {
+  "t": "Test de Turing",
+  "d": "Prueba propuesta por Alan Turing en 1950: una máquina la supera si, conversando por escrito, una persona no sabe distinguirla de otra persona.",
+  "s": "1.2"
+ },
+ "agi": {
+  "t": "IA general (AGI)",
+  "d": "Sistema capaz de aprender y resolver cualquier tarea intelectual que haga una persona, transfiriendo lo aprendido entre tareas. Es un objetivo de investigación, no una realidad.",
+  "s": "1.2"
+ },
+ "aprendizaje_automatico": {
+  "t": "Aprendizaje automático",
+  "d": "Rama de la IA en la que los programas mejoran en una tarea a partir de datos o experiencia, sin que se les programen las reglas de forma explícita.",
+  "s": "1.3"
+ },
+ "supervisado": {
+  "t": "Aprendizaje supervisado",
+  "d": "Aprendizaje a partir de ejemplos con la respuesta correcta (etiqueta). El modelo aprende a predecir la etiqueta de ejemplos nuevos.",
+  "s": "2.2"
+ },
+ "no_supervisado": {
+  "t": "Aprendizaje no supervisado",
+  "d": "Aprendizaje sin etiquetas: el modelo descubre estructura en los datos, como grupos, dimensiones principales o casos raros.",
+  "s": "2.2"
+ },
+ "refuerzo": {
+  "t": "Aprendizaje por refuerzo",
+  "d": "Aprendizaje en el que un agente prueba acciones en un entorno y recibe recompensas o castigos; aprende la política que maximiza la recompensa a largo plazo.",
+  "s": "2.2"
+ },
+ "inductivo": {
+  "t": "Aprendizaje inductivo",
+  "d": "Obtener reglas generales a partir de ejemplos concretos. Los árboles de decisión son el ejemplo clásico.",
+  "s": "2.4"
+ },
+ "rbc": {
+  "t": "Razonamiento basado en casos",
+  "d": "Técnica que resuelve un problema nuevo buscando los casos pasados más parecidos y adaptando su solución. El algoritmo de los k vecinos más cercanos es su forma más sencilla.",
+  "s": "2.4"
+ },
+ "arbol_decision": {
+  "t": "Árbol de decisión",
+  "d": "Modelo que decide mediante preguntas sucesivas sobre las variables (¿lag24 > 15?). Es fácil de interpretar y la base de los bosques aleatorios y del potenciado.",
+  "s": "2.3"
+ },
+ "clasificacion": {
+  "t": "Clasificación",
+  "d": "Tarea supervisada en la que la etiqueta es una categoría, como «demanda alta» o «normal».",
+  "s": "2.3"
+ },
+ "regresion": {
+  "t": "Regresión",
+  "d": "Tarea supervisada en la que la etiqueta es un número, como los viajes de la próxima hora.",
+  "s": "2.3"
+ },
+ "anomalia": {
+  "t": "Detección de anomalías",
+  "d": "Encontrar los datos que se comportan de forma muy distinta al resto, como un día festivo, un sensor roto o un fraude.",
+  "s": "2.3"
+ },
+ "clustering": {
+  "t": "Agrupamiento (clustering)",
+  "d": "Tarea no supervisada que reúne en grupos los datos parecidos entre sí y distintos de los de otros grupos.",
+  "s": "2.3"
+ },
+ "q_learning": {
+  "t": "Q-learning",
+  "d": "Algoritmo de aprendizaje por refuerzo que aprende una tabla Q con el valor de cada acción en cada estado, actualizándola con la recompensa obtenida y el mejor valor del estado siguiente.",
+  "s": "2.5"
+ },
+ "caracteristica": {
+  "t": "Característica (variable de entrada)",
+  "d": "Cada dato que recibe el modelo para predecir, como la hora, la temperatura o los viajes de la hora anterior. En inglés, *feature*.",
+  "s": "2.1"
+ },
+ "etiqueta": {
+  "t": "Etiqueta",
+  "d": "La respuesta correcta de cada ejemplo en aprendizaje supervisado: lo que el modelo debe aprender a predecir.",
+  "s": "2.1"
+ },
+ "validacion": {
+  "t": "Conjunto de validación",
+  "d": "Datos apartados para comparar modelos y elegir hiperparámetros. No se usan para entrenar ni para la nota final, que da el conjunto de test.",
+  "s": "3.2"
+ },
+ "test": {
+  "t": "Conjunto de test",
+  "d": "Datos que se guardan sin tocar hasta el final para estimar cómo funcionará el modelo con datos nuevos. Se usa una sola vez.",
+  "s": "3.2"
+ },
+ "sobreajuste": {
+  "t": "Sobreajuste",
+  "d": "Cuando el modelo memoriza el entrenamiento, ruido incluido, y funciona mucho peor con datos nuevos.",
+  "s": "3.3"
+ },
+ "hiperparametro": {
+  "t": "Hiperparámetro",
+  "d": "Ajuste del modelo que no se aprende de los datos sino que se elige antes de entrenar, como la profundidad de un árbol o el número de vecinos.",
+  "s": "3.5"
+ },
+ "validacion_cruzada": {
+  "t": "Validación cruzada",
+  "d": "Repetir el entrenamiento y la validación con varias particiones de los datos y promediar los resultados para que la estimación sea más estable.",
+  "s": "3.5"
+ },
+ "linea_base": {
+  "t": "Línea base",
+  "d": "Modelo muy sencillo (la media, el valor de la semana pasada) con el que se compara cualquier modelo. Si no se le gana, el modelo no aporta nada.",
+  "s": "3.3"
+ },
+ "pipeline": {
+  "t": "Canalización (pipeline)",
+  "d": "Secuencia de pasos (escalar, transformar, modelar) que se entrena y se aplica como una sola pieza, evitando aplicar transformaciones distintas en entrenamiento y en producción.",
+  "s": "3.6"
+ },
+ "kmeans": {
+  "t": "k-medias",
+  "d": "Algoritmo de agrupamiento que reparte los datos en k grupos, asignando cada punto al centro más cercano y recalculando los centros hasta que no cambian.",
+  "s": "4.2"
+ },
+ "silueta": {
+  "t": "Coeficiente de silueta",
+  "d": "Medida de entre −1 y 1 de lo bien separado que está cada punto de los otros grupos respecto a lo cerca que está de su propio grupo. Ayuda a elegir el número de grupos.",
+  "s": "4.2"
+ },
+ "dbscan": {
+  "t": "DBSCAN",
+  "d": "Algoritmo de agrupamiento por densidad: forma grupos con las zonas donde hay muchos puntos juntos y marca como ruido los puntos aislados. No necesita saber cuántos grupos hay.",
+  "s": "4.3"
+ },
+ "pca": {
+  "t": "Análisis de componentes principales (PCA)",
+  "d": "Técnica que resume muchas variables en unas pocas nuevas (componentes) que conservan la mayor parte de la variación de los datos.",
+  "s": "4.4"
+ },
+ "isolation_forest": {
+  "t": "Isolation Forest",
+  "d": "Algoritmo de detección de anomalías que separa los datos con cortes al azar: los puntos raros se aíslan con muy pocos cortes.",
+  "s": "4.5"
+ },
+ "red_neuronal": {
+  "t": "Red neuronal artificial",
+  "d": "Modelo formado por capas de neuronas artificiales conectadas; cada neurona suma sus entradas con unos pesos y aplica una función de activación.",
+  "s": "5.2"
+ },
+ "activacion": {
+  "t": "Función de activación",
+  "d": "Función no lineal que aplica cada neurona a su suma (ReLU, sigmoide, tanh). Sin ella, una red de muchas capas equivaldría a un modelo lineal.",
+  "s": "5.2"
+ },
+ "descenso_gradiente": {
+  "t": "Descenso de gradiente",
+  "d": "Método para entrenar: se calcula hacia dónde crece el error respecto a cada peso y se mueven los pesos un poco en sentido contrario, una y otra vez.",
+  "s": "5.2"
+ },
+ "retropropagacion": {
+  "t": "Retropropagación",
+  "d": "Algoritmo que calcula de forma eficiente el gradiente del error respecto a todos los pesos de una red, propagando el error desde la salida hacia las primeras capas.",
+  "s": "5.2"
+ },
+ "aprendizaje_profundo": {
+  "t": "Aprendizaje profundo",
+  "d": "Aprendizaje automático con redes neuronales de muchas capas, que aprenden por sí mismas las características a partir de datos en bruto como imágenes, sonido o texto.",
+  "s": "5.1"
+ },
+ "cnn": {
+  "t": "Red convolucional (CNN)",
+  "d": "Red neuronal para imágenes que usa filtros pequeños que recorren la imagen (convoluciones) y capas de agrupación, de modo que reconoce un patrón esté donde esté.",
+  "s": "5.3"
+ },
+ "matriz_confusion": {
+  "t": "Matriz de confusión",
+  "d": "Tabla que cruza la clase real con la predicha y muestra cuántos aciertos y de qué tipo son los errores (falsos positivos y falsos negativos).",
+  "s": "6.3"
+ },
+ "precision_exhaustividad": {
+  "t": "Precisión y exhaustividad",
+  "d": "La precisión es qué parte de los avisos del modelo eran ciertos; la exhaustividad (*recall*), qué parte de los casos reales detectó. F1 es su media armónica.",
+  "s": "6.3"
+ },
+ "generalizacion": {
+  "t": "Capacidad de generalización",
+  "d": "Lo bien que funciona un modelo con datos nuevos, distintos de los de entrenamiento. Es lo único que importa en producción.",
+  "s": "6.1"
+ },
+ "curva_aprendizaje": {
+  "t": "Curva de aprendizaje",
+  "d": "Gráfica del error en entrenamiento y en validación según crece el número de ejemplos. Indica si al modelo le faltan datos o le sobra complejidad.",
+  "s": "6.1"
+ },
+ "fuga_datos": {
+  "t": "Fuga de datos",
+  "d": "Cuando el modelo recibe durante el entrenamiento información que no tendría en producción, como datos del futuro. Da resultados espectaculares y falsos.",
+  "s": "3.7"
+ }
+}

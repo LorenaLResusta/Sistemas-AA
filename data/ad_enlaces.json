@@ -1,0 +1,659 @@
+{
+ "teoria": {
+  "1.1": {
+   "t": "La IA débil",
+   "a": "1-la-ia-débil",
+   "p": "ud01-ia-fuerte-debil/ud01-teoria",
+   "n": "1"
+  },
+  "1.2": {
+   "t": "La IA fuerte",
+   "a": "2-la-ia-fuerte",
+   "p": "ud01-ia-fuerte-debil/ud01-teoria",
+   "n": "2"
+  },
+  "1.3": {
+   "t": "IA, aprendizaje automático y aprendizaje profundo",
+   "a": "3-ia-aprendizaje-automático-y-aprendizaje-profundo",
+   "p": "ud01-ia-fuerte-debil/ud01-teoria",
+   "n": "3"
+  },
+  "1.4": {
+   "t": "Qué problemas resuelve cada tipo",
+   "a": "4-qué-problemas-resuelve-cada-tipo",
+   "p": "ud01-ia-fuerte-debil/ud01-teoria",
+   "n": "4"
+  },
+  "1.5": {
+   "t": "Ventajas de cada tipo y ámbitos de aplicación",
+   "a": "5-ventajas-de-cada-tipo-y-ámbitos-de-aplicación",
+   "p": "ud01-ia-fuerte-debil/ud01-teoria",
+   "n": "5"
+  },
+  "2.1": {
+   "t": "Principios del aprendizaje automático",
+   "a": "1-principios-del-aprendizaje-automático",
+   "p": "ud02-sistemas-aa/ud02-teoria",
+   "n": "1"
+  },
+  "2.2": {
+   "t": "Tipos de aprendizaje automático",
+   "a": "2-tipos-de-aprendizaje-automático",
+   "p": "ud02-sistemas-aa/ud02-teoria",
+   "n": "2"
+  },
+  "2.3": {
+   "t": "Familias de algoritmos",
+   "a": "3-familias-de-algoritmos",
+   "p": "ud02-sistemas-aa/ud02-teoria",
+   "n": "3"
+  },
+  "2.4": {
+   "t": "Técnicas principales",
+   "a": "4-técnicas-principales",
+   "p": "ud02-sistemas-aa/ud02-teoria",
+   "n": "4"
+  },
+  "2.5": {
+   "t": "Aprendizaje por refuerzo",
+   "a": "5-aprendizaje-por-refuerzo",
+   "p": "ud02-sistemas-aa/ud02-teoria",
+   "n": "5"
+  },
+  "2.6": {
+   "t": "Herramientas, plataformas y aplicaciones",
+   "a": "6-herramientas-plataformas-y-aplicaciones",
+   "p": "ud02-sistemas-aa/ud02-teoria",
+   "n": "6"
+  },
+  "3.1": {
+   "t": "Datos etiquetados",
+   "a": "1-datos-etiquetados",
+   "p": "ud03-supervisado/ud03-teoria",
+   "n": "1"
+  },
+  "3.2": {
+   "t": "Seleccionar los datos: entrenamiento, validación y test",
+   "a": "2-seleccionar-los-datos-entrenamiento-validación-y-test",
+   "p": "ud03-supervisado/ud03-teoria",
+   "n": "2"
+  },
+  "3.3": {
+   "t": "Línea base y construcción del modelo",
+   "a": "3-línea-base-y-construcción-del-modelo",
+   "p": "ud03-supervisado/ud03-teoria",
+   "n": "3"
+  },
+  "3.4": {
+   "t": "Validar el modelo",
+   "a": "4-validar-el-modelo",
+   "p": "ud03-supervisado/ud03-teoria",
+   "n": "4"
+  },
+  "3.5": {
+   "t": "Ajustar hiperparámetros y características",
+   "a": "5-ajustar-hiperparámetros-y-características",
+   "p": "ud03-supervisado/ud03-teoria",
+   "n": "5"
+  },
+  "3.6": {
+   "t": "Implementar el modelo",
+   "a": "6-implementar-el-modelo",
+   "p": "ud03-supervisado/ud03-teoria",
+   "n": "6"
+  },
+  "3.7": {
+   "t": "Riesgos del modelo",
+   "a": "7-riesgos-del-modelo",
+   "p": "ud03-supervisado/ud03-teoria",
+   "n": "7"
+  },
+  "3.8": {
+   "t": "Verificar y optimizar con el test",
+   "a": "8-verificar-y-optimizar-con-el-test",
+   "p": "ud03-supervisado/ud03-teoria",
+   "n": "8"
+  },
+  "4.1": {
+   "t": "Problemas sin etiquetas",
+   "a": "1-problemas-sin-etiquetas",
+   "p": "ud04-no-supervisado/ud04-teoria",
+   "n": "1"
+  },
+  "4.2": {
+   "t": "k-medias: zonas de reparto",
+   "a": "2-k-medias-zonas-de-reparto",
+   "p": "ud04-no-supervisado/ud04-teoria",
+   "n": "2"
+  },
+  "4.3": {
+   "t": "Agrupamiento jerárquico y DBSCAN",
+   "a": "3-agrupamiento-jerárquico-y-dbscan",
+   "p": "ud04-no-supervisado/ud04-teoria",
+   "n": "3"
+  },
+  "4.4": {
+   "t": "Reducir la dimensión con PCA",
+   "a": "4-reducir-la-dimensión-con-pca",
+   "p": "ud04-no-supervisado/ud04-teoria",
+   "n": "4"
+  },
+  "4.5": {
+   "t": "Detectar anomalías",
+   "a": "5-detectar-anomalías",
+   "p": "ud04-no-supervisado/ud04-teoria",
+   "n": "5"
+  },
+  "4.6": {
+   "t": "Validar y optimizar un modelo no supervisado",
+   "a": "6-validar-y-optimizar-un-modelo-no-supervisado",
+   "p": "ud04-no-supervisado/ud04-teoria",
+   "n": "6"
+  },
+  "5.1": {
+   "t": "Aprendizaje automático frente a aprendizaje profundo",
+   "a": "1-aprendizaje-automático-frente-a-aprendizaje-profundo",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "1"
+  },
+  "5.2": {
+   "t": "Cómo aprende una red neuronal",
+   "a": "2-cómo-aprende-una-red-neuronal",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "2"
+  },
+  "5.3": {
+   "t": "Redes convolucionales",
+   "a": "3-redes-convolucionales",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "3"
+  },
+  "5.4": {
+   "t": "Elegir el modelo neuronal",
+   "a": "4-elegir-el-modelo-neuronal",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "4"
+  },
+  "5.5": {
+   "t": "Comparar con otros métodos",
+   "a": "5-comparar-con-otros-métodos",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "5"
+  },
+  "5.6": {
+   "t": "Reconocer una red entrenada",
+   "a": "6-reconocer-una-red-entrenada",
+   "p": "ud05-redes-neuronales/ud05-teoria",
+   "n": "6"
+  },
+  "6.1": {
+   "t": "Capacidad de generalización",
+   "a": "1-capacidad-de-generalización",
+   "p": "ud06-calidad/ud06-teoria",
+   "n": "1"
+  },
+  "6.2": {
+   "t": "Test y validación",
+   "a": "2-test-y-validación",
+   "p": "ud06-calidad/ud06-teoria",
+   "n": "2"
+  },
+  "6.3": {
+   "t": "Matriz de confusión y métricas",
+   "a": "3-matriz-de-confusión-y-métricas",
+   "p": "ud06-calidad/ud06-teoria",
+   "n": "3"
+  },
+  "6.4": {
+   "t": "Conveniencia de los algoritmos y principios de la computación",
+   "a": "4-conveniencia-de-los-algoritmos-y-principios-de-la-computación",
+   "p": "ud06-calidad/ud06-teoria",
+   "n": "4"
+  },
+  "6.5": {
+   "t": "Grandes volúmenes de datos",
+   "a": "5-grandes-volúmenes-de-datos",
+   "p": "ud06-calidad/ud06-teoria",
+   "n": "5"
+  }
+ },
+ "practicas": {
+  "1.1": {
+   "t": "Una IA débil fuera de su terreno",
+   "a": "práctica-11--una-ia-débil-fuera-de-su-terreno",
+   "p": "ud01-ia-fuerte-debil/ud01-practicas"
+  },
+  "1.2": {
+   "t": "¿Existe la IA fuerte?",
+   "a": "práctica-12--existe-la-ia-fuerte",
+   "p": "ud01-ia-fuerte-debil/ud01-practicas"
+  },
+  "1.3": {
+   "t": "¿IA, aprendizaje automático o profundo?",
+   "a": "práctica-13--ia-aprendizaje-automático-o-profundo",
+   "p": "ud01-ia-fuerte-debil/ud01-practicas"
+  },
+  "1.4": {
+   "t": "Un tipo de IA para cada problema",
+   "a": "práctica-14--un-tipo-de-ia-para-cada-problema",
+   "p": "ud01-ia-fuerte-debil/ud01-practicas"
+  },
+  "1.P": {
+   "t": "Ficha de IA de BiciTuria",
+   "a": "tarea-del-proyecto--ficha-de-ia-de-bicituria",
+   "p": "ud01-ia-fuerte-debil/ud01-practicas"
+  },
+  "2.1": {
+   "t": "Un árbol que aprende reglas",
+   "a": "práctica-21--un-árbol-que-aprende-reglas",
+   "p": "ud02-sistemas-aa/ud02-practicas"
+  },
+  "2.2": {
+   "t": "Razonar por casos",
+   "a": "práctica-22--razonar-por-casos",
+   "p": "ud02-sistemas-aa/ud02-practicas"
+  },
+  "2.3": {
+   "t": "Un agente que aprende por refuerzo",
+   "a": "práctica-23--un-agente-que-aprende-por-refuerzo",
+   "p": "ud02-sistemas-aa/ud02-practicas"
+  },
+  "2.4": {
+   "t": "Comparar tipos y técnicas",
+   "a": "práctica-24--comparar-tipos-y-técnicas",
+   "p": "ud02-sistemas-aa/ud02-practicas"
+  },
+  "2.5": {
+   "t": "Herramientas y plataformas",
+   "a": "práctica-25--herramientas-y-plataformas",
+   "p": "ud02-sistemas-aa/ud02-practicas"
+  },
+  "2.P": {
+   "t": "El catálogo de técnicas",
+   "a": "tarea-del-proyecto--el-catálogo-de-técnicas",
+   "p": "ud02-sistemas-aa/ud02-practicas"
+  },
+  "3.1": {
+   "t": "Preparar los datos etiquetados",
+   "a": "práctica-31--preparar-los-datos-etiquetados",
+   "p": "ud03-supervisado/ud03-practicas"
+  },
+  "3.2": {
+   "t": "Dividir sin mirar el futuro",
+   "a": "práctica-32--dividir-sin-mirar-el-futuro",
+   "p": "ud03-supervisado/ud03-practicas"
+  },
+  "3.3": {
+   "t": "Regresión de la demanda",
+   "a": "práctica-33--regresión-de-la-demanda",
+   "p": "ud03-supervisado/ud03-practicas"
+  },
+  "3.4": {
+   "t": "Clasificar la demanda alta",
+   "a": "práctica-34--clasificar-la-demanda-alta",
+   "p": "ud03-supervisado/ud03-practicas"
+  },
+  "3.5": {
+   "t": "Ajustar hiperparámetros y características",
+   "a": "práctica-35--ajustar-hiperparámetros-y-características",
+   "p": "ud03-supervisado/ud03-practicas"
+  },
+  "3.6": {
+   "t": "Predecir datos nuevos",
+   "a": "práctica-36--predecir-datos-nuevos",
+   "p": "ud03-supervisado/ud03-practicas"
+  },
+  "3.7": {
+   "t": "Riesgos del modelo",
+   "a": "práctica-37--riesgos-del-modelo",
+   "p": "ud03-supervisado/ud03-practicas"
+  },
+  "3.P": {
+   "t": "El predictor de demanda",
+   "a": "tarea-del-proyecto--el-predictor-de-demanda",
+   "p": "ud03-supervisado/ud03-practicas"
+  },
+  "4.1": {
+   "t": "Zonas de reparto con k-medias",
+   "a": "práctica-41--zonas-de-reparto-con-k-medias",
+   "p": "ud04-no-supervisado/ud04-practicas"
+  },
+  "4.2": {
+   "t": "Jerárquico y DBSCAN",
+   "a": "práctica-42--jerárquico-y-dbscan",
+   "p": "ud04-no-supervisado/ud04-practicas"
+  },
+  "4.3": {
+   "t": "Reducir la dimensión con PCA",
+   "a": "práctica-43--reducir-la-dimensión-con-pca",
+   "p": "ud04-no-supervisado/ud04-practicas"
+  },
+  "4.4": {
+   "t": "Días raros",
+   "a": "práctica-44--días-raros",
+   "p": "ud04-no-supervisado/ud04-practicas"
+  },
+  "4.5": {
+   "t": "Validar y optimizar sin etiquetas",
+   "a": "práctica-45--validar-y-optimizar-sin-etiquetas",
+   "p": "ud04-no-supervisado/ud04-practicas"
+  },
+  "4.P": {
+   "t": "Zonas de reparto y días raros",
+   "a": "tarea-del-proyecto--zonas-de-reparto-y-días-raros",
+   "p": "ud04-no-supervisado/ud04-practicas"
+  },
+  "5.1": {
+   "t": "Una red desde cero",
+   "a": "práctica-51--una-red-desde-cero",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.2": {
+   "t": "La primera red en PyTorch",
+   "a": "práctica-52--la-primera-red-en-pytorch",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.3": {
+   "t": "Una red convolucional para leer dígitos",
+   "a": "práctica-53--una-red-convolucional-para-leer-dígitos",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.4": {
+   "t": "Comparar con otros métodos",
+   "a": "práctica-54--comparar-con-otros-métodos",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.5": {
+   "t": "Reconocer una red entrenada",
+   "a": "práctica-55--reconocer-una-red-entrenada",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "5.P": {
+   "t": "El lector de códigos de bici",
+   "a": "tarea-del-proyecto--el-lector-de-códigos-de-bici",
+   "p": "ud05-redes-neuronales/ud05-practicas"
+  },
+  "6.1": {
+   "t": "Generalización y curvas de aprendizaje",
+   "a": "práctica-61--generalización-y-curvas-de-aprendizaje",
+   "p": "ud06-calidad/ud06-practicas"
+  },
+  "6.2": {
+   "t": "Matriz de confusión y coste de los errores",
+   "a": "práctica-62--matriz-de-confusión-y-coste-de-los-errores",
+   "p": "ud06-calidad/ud06-practicas"
+  },
+  "6.3": {
+   "t": "Buscar fugas de datos",
+   "a": "práctica-63--buscar-fugas-de-datos",
+   "p": "ud06-calidad/ud06-practicas"
+  },
+  "6.4": {
+   "t": "Coste computacional",
+   "a": "práctica-64--coste-computacional",
+   "p": "ud06-calidad/ud06-practicas"
+  },
+  "6.5": {
+   "t": "Grandes volúmenes por partes",
+   "a": "práctica-65--grandes-volúmenes-por-partes",
+   "p": "ud06-calidad/ud06-practicas"
+  },
+  "6.P": {
+   "t": "El informe de calidad",
+   "a": "tarea-del-proyecto--el-informe-de-calidad",
+   "p": "ud06-calidad/ud06-practicas"
+  }
+ },
+ "pra2teo": {
+  "1.1": [
+   "1.1"
+  ],
+  "1.2": [
+   "1.2"
+  ],
+  "1.3": [
+   "1.3"
+  ],
+  "1.4": [
+   "1.4",
+   "1.5"
+  ],
+  "1.P": [
+   "1.5"
+  ],
+  "2.1": [
+   "2.1",
+   "2.4"
+  ],
+  "2.2": [
+   "2.4"
+  ],
+  "2.3": [
+   "2.5"
+  ],
+  "2.4": [
+   "2.2",
+   "2.3"
+  ],
+  "2.5": [
+   "2.6"
+  ],
+  "2.P": [
+   "2.1",
+   "2.6"
+  ],
+  "3.1": [
+   "3.1"
+  ],
+  "3.2": [
+   "3.2"
+  ],
+  "3.3": [
+   "3.3",
+   "3.4"
+  ],
+  "3.4": [
+   "3.4"
+  ],
+  "3.5": [
+   "3.5",
+   "3.8"
+  ],
+  "3.6": [
+   "3.6"
+  ],
+  "3.7": [
+   "3.7"
+  ],
+  "3.P": [
+   "3.1",
+   "3.8"
+  ],
+  "4.1": [
+   "4.1",
+   "4.2"
+  ],
+  "4.2": [
+   "4.3"
+  ],
+  "4.3": [
+   "4.4"
+  ],
+  "4.4": [
+   "4.5"
+  ],
+  "4.5": [
+   "4.6"
+  ],
+  "4.P": [
+   "4.1",
+   "4.6"
+  ],
+  "5.1": [
+   "5.2"
+  ],
+  "5.2": [
+   "5.2"
+  ],
+  "5.3": [
+   "5.3",
+   "5.4"
+  ],
+  "5.4": [
+   "5.1",
+   "5.5"
+  ],
+  "5.5": [
+   "5.6"
+  ],
+  "5.P": [
+   "5.1",
+   "5.6"
+  ],
+  "6.1": [
+   "6.1",
+   "6.2"
+  ],
+  "6.2": [
+   "6.3"
+  ],
+  "6.3": [
+   "6.2"
+  ],
+  "6.4": [
+   "6.4"
+  ],
+  "6.5": [
+   "6.5"
+  ],
+  "6.P": [
+   "6.1",
+   "6.5"
+  ]
+ },
+ "teo2pra": {
+  "1.1": [
+   "1.1"
+  ],
+  "1.2": [
+   "1.2"
+  ],
+  "1.3": [
+   "1.3"
+  ],
+  "1.4": [
+   "1.4"
+  ],
+  "1.5": [
+   "1.4",
+   "1.P"
+  ],
+  "2.1": [
+   "2.1",
+   "2.P"
+  ],
+  "2.4": [
+   "2.1",
+   "2.2"
+  ],
+  "2.5": [
+   "2.3"
+  ],
+  "2.2": [
+   "2.4"
+  ],
+  "2.3": [
+   "2.4"
+  ],
+  "2.6": [
+   "2.5",
+   "2.P"
+  ],
+  "3.1": [
+   "3.1",
+   "3.P"
+  ],
+  "3.2": [
+   "3.2"
+  ],
+  "3.3": [
+   "3.3"
+  ],
+  "3.4": [
+   "3.3",
+   "3.4"
+  ],
+  "3.5": [
+   "3.5"
+  ],
+  "3.8": [
+   "3.5",
+   "3.P"
+  ],
+  "3.6": [
+   "3.6"
+  ],
+  "3.7": [
+   "3.7"
+  ],
+  "4.1": [
+   "4.1",
+   "4.P"
+  ],
+  "4.2": [
+   "4.1"
+  ],
+  "4.3": [
+   "4.2"
+  ],
+  "4.4": [
+   "4.3"
+  ],
+  "4.5": [
+   "4.4"
+  ],
+  "4.6": [
+   "4.5",
+   "4.P"
+  ],
+  "5.2": [
+   "5.1",
+   "5.2"
+  ],
+  "5.3": [
+   "5.3"
+  ],
+  "5.4": [
+   "5.3"
+  ],
+  "5.1": [
+   "5.4",
+   "5.P"
+  ],
+  "5.5": [
+   "5.4"
+  ],
+  "5.6": [
+   "5.5",
+   "5.P"
+  ],
+  "6.1": [
+   "6.1",
+   "6.P"
+  ],
+  "6.2": [
+   "6.1",
+   "6.3"
+  ],
+  "6.3": [
+   "6.2"
+  ],
+  "6.4": [
+   "6.4"
+  ],
+  "6.5": [
+   "6.5",
+   "6.P"
+  ]
+ }
+}
