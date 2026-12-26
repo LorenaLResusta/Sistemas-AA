@@ -87,6 +87,9 @@ Para el aviso de demanda alta de la unidad 3 (bosque aleatorio, octubre): precis
 
 En la práctica, la métrica debe reflejar el **coste real de cada error**. Si no avisar de una hora punta cuesta cuatro veces más que una falsa alarma, la mejor configuración no es la de mayor exactitud ni la de mayor F1, sino la de menor coste total.
 
+> [!WARNING]
+> **Error típico:** presumir de exactitud con clases desequilibradas. Si solo falla el 5 %, decir siempre «todo bien» acierta el 95 %.
+
 {{< practicas "6.3" >}}
 
 ## 4. Conveniencia de los algoritmos y principios de la computación
@@ -167,3 +170,6 @@ La **extracción automática de información** de grandes volúmenes combina tod
   answer: 2
   explain: "El bosque necesita todos los datos en cada árbol."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud06-calidad/ud06-juego/): quiz, parejas y caza de errores.

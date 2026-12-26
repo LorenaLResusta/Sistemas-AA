@@ -1,0 +1,46 @@
+quiz:
+- q: "Un programa gana a cualquiera al ajedrez y no sabe jugar a las damas. ¿Qué es?"
+  o: ["IA débil", "IA fuerte", "No es IA", "IA general"]
+  e: "Fuera de su tarea no sabe nada."
+  ref: "1-la-ia-débil"
+- q: "¿Qué se espera de una IA fuerte?"
+  o: ["Aprender y razonar en cualquier tarea, como una persona", "Que pese mucho", "Que gaste más", "Que sea más rápida"]
+  e: "Hoy es una hipótesis de investigación."
+  ref: "2-la-ia-fuerte"
+- q: "¿Qué es una red neuronal profunda?"
+  o: ["Una con varias capas entre la entrada y la salida", "Una bajo el agua", "Una muy lenta", "Una sin datos"]
+  e: "Cada capa aprende rasgos más complejos."
+  ref: "3-ia-aprendizaje-automático-y-aprendizaje-profundo"
+- q: "¿Qué necesita un modelo de aprendizaje para detectar averías?"
+  o: ["Ejemplos de averías y de bicis sanas", "Reglas escritas", "Una cámara", "Suerte"]
+  e: "Sin ejemplos no hay aprendizaje."
+  ref: "3-ia-aprendizaje-automático-y-aprendizaje-profundo"
+- q: "Hay 8 reglas que nunca cambian. ¿Qué eliges?"
+  o: ["Programarlas", "Una red profunda", "Esperar a la IA fuerte", "Un modelo de lenguaje"]
+  e: "Más barato, más rápido y fácil de explicar."
+  ref: "4-qué-problemas-resuelve-cada-tipo"
+- q: "¿Qué ventaja tiene la IA débil?"
+  o: ["Es útil hoy en tareas concretas y se puede medir", "Tiene conciencia", "No comete errores", "No necesita datos"]
+  e: "Traducir, recomendar, detectar fraudes."
+  ref: "5-ventajas-de-cada-tipo-y-ámbitos-de-aplicación"
+- q: "Un asistente escribe con mucha seguridad. ¿Significa que sabe?"
+  o: ["No: escribir bien no garantiza que sea cierto", "Sí", "Solo en español", "Solo si es largo"]
+  e: "Comprueba lo importante."
+  ref: "2-la-ia-fuerte"
+parejas:
+- ["Habitación china", "Seguir reglas no es comprender"]
+- ["Prueba de Turing", "Conversar como una persona"]
+- ["Aprendizaje profundo", "Redes con muchas capas"]
+- ["Aprendizaje automático", "Mejora con datos"]
+- ["Generalizar", "Acertar en casos nuevos"]
+- ["IA generativa", "Crea textos o imágenes"]
+caza:
+  titulo: "Afirmaciones de un folleto comercial, con tres errores"
+  lineas:
+  - ["«Nuestro sistema predice la demanda por estación»"]
+  - ["«Se entrena con dos años de viajes»"]
+  - ["«Tiene conciencia de lo que hace»", "Ningún sistema actual tiene conciencia. Calcula a partir de datos."]
+  - ["«Acierta el 100 % de las veces»", "Ningún modelo es perfecto. Hay que decir el error y en qué casos falla."]
+  - ["«Se compara con la media de cada hora»"]
+  - ["«Funcionará igual en cualquier ciudad sin cambios»", "Aprendió de una ciudad. En otra hay que probarlo y seguramente volver a entrenarlo."]
+  - ["«Una persona revisa las decisiones importantes»"]

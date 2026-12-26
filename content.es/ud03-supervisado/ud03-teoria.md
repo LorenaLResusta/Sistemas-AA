@@ -160,6 +160,9 @@ Ajustar las **características** suele dar más que ajustar hiperparámetros. La
 - `festivo`: los festivos locales (1 de enero, 19 de marzo, 1 de mayo, 9 de octubre, 25 de diciembre).
 - `media24`: la media de viajes de las 24 horas anteriores, que resume si es un día flojo o fuerte.
 
+> [!TIP]
+> **Pon precio a cada error.** ¿Qué cuesta más, una falsa alarma o un caso perdido? La respuesta te dice qué métrica mirar y qué umbral poner.
+
 {{< practicas "3.5" >}}
 
 ## 6. Implementar el modelo
@@ -242,3 +245,6 @@ Si el resultado del test no convence, **no** se vuelve a ajustar mirando el test
   answer: 1
   explain: "Ajustar con el test lo convierte en validación y la nota deja de ser fiable."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-supervisado/ud03-juego/): quiz, parejas y caza de errores.

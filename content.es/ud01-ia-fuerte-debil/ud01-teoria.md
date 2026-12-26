@@ -178,3 +178,6 @@ Para BiciTuria, la pregunta útil no es «¿tenemos IA?», sino **qué problema 
   answer: 2
   explain: "Los demás son tareas concretas que ya resuelve la IA débil."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-ia-fuerte-debil/ud01-juego/): quiz, parejas y caza de errores.

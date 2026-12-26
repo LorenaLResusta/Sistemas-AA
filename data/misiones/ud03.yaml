@@ -1,0 +1,51 @@
+quiz:
+- q: "¿Qué es una etiqueta?"
+  o: ["La respuesta correcta de un ejemplo", "El nombre del fichero", "Un comentario", "Un color"]
+  e: "Si está mal, el modelo aprende mal."
+  ref: "1-datos-etiquetados"
+- q: "¿Para qué sirve la línea base?"
+  o: ["Para saber si el modelo aporta algo", "Para dibujar", "Para limpiar", "Para etiquetar"]
+  e: "Por ejemplo, predecir siempre la media de esa hora."
+  ref: "3-línea-base-y-construcción-del-modelo"
+- q: "¿Qué indica un error alto en entrenamiento y en validación?"
+  o: ["Subajuste", "Sobreajuste", "Todo bien", "Una fuga"]
+  e: "Falta información o el modelo es muy simple."
+  ref: "4-validar-el-modelo"
+- q: "¿Qué hiperparámetro reduce el sobreajuste de un árbol?"
+  o: ["Limitar su profundidad", "Darle más profundidad", "Quitar datos", "Cambiar la semilla"]
+  e: "También el mínimo de ejemplos por hoja."
+  ref: "5-ajustar-hiperparámetros-y-características"
+- q: "¿Qué se guarda para poner el modelo en marcha?"
+  o: ["El modelo y toda la preparación de los datos", "Solo el gráfico", "Solo la nota", "El cuaderno impreso"]
+  e: "Y las versiones de las bibliotecas."
+  ref: "6-implementar-el-modelo"
+- q: "¿Qué riesgo hay si el modelo decide solo dónde no llevar bicis?"
+  o: ["Dejar sin servicio a barrios con pocos datos", "Ninguno", "Que se gasten las ruedas", "Que tarde"]
+  e: "Sin bicis no hay viajes, y sin viajes el modelo dice que no hacen falta."
+  ref: "7-riesgos-del-modelo"
+- q: "Subes el umbral de decisión de 0,5 a 0,8. ¿Qué pasa?"
+  o: ["Menos falsas alarmas y más casos perdidos", "Más alarmas", "Nada", "El modelo se reentrena"]
+  e: "Elige el umbral según lo que cuesta cada error."
+  ref: "5-ajustar-hiperparámetros-y-características"
+parejas:
+- ["Precisión", "De lo que marqué, cuánto era cierto"]
+- ["Recall", "De lo cierto, cuánto encontré"]
+- ["MAE", "Error medio"]
+- ["Hiperparámetro", "Se elige antes de entrenar"]
+- ["Parámetro", "Se aprende al entrenar"]
+- ["Fuga", "Información que no tendrías"]
+caza:
+  titulo: "Entrenamiento supervisado con tres errores"
+  lineas:
+  - ["datos = datos.sort_values(\"hora\")"]
+  - ["tr = datos[datos.hora < \"2026-05-01\"]"]
+  - ["va = datos[datos.hora.between(\"2026-04-15\", \"2026-06-01\")]", "Se solapa con el entrenamiento desde el 15 de abril. Debe empezar el 1 de mayo."]
+  - ["te = datos[datos.hora > \"2026-06-01\"]"]
+  - ["base = abs(va.viajes - tr.viajes.mean()).mean()"]
+  - ["mejor = None"]
+  - ["for p in [3, 5, 8, 12]:"]
+  - ["    m = DecisionTreeRegressor(max_depth=p, random_state=0).fit(tr[X], tr.viajes)"]
+  - ["    e = abs(te.viajes - m.predict(te[X])).mean()", "Elige la profundidad con el test. Se usa la validación."]
+  - ["    if mejor is None or e > mejor[0]:", "Se queda con el error más alto. Es e < mejor[0]."]
+  - ["        mejor = (e, p, m)"]
+  - ["print(base, mejor[:2])"]

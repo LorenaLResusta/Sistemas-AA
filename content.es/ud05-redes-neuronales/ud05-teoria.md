@@ -220,3 +220,6 @@ Se cargan solo pesos de origen propio y, con versiones recientes de PyTorch, con
   answer: 1
   explain: "Siempre elige uno de los diez dígitos; hay que añadir controles."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-redes-neuronales/ud05-juego/): quiz, parejas y caza de errores.
