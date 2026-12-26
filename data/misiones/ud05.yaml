@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué ajusta una red al aprender?"
+  o: ["Los pesos", "Las etiquetas", "El número de capas", "Los datos"]
+  e: "Poco a poco, en la dirección que reduce el error."
+  ref: "2-cómo-aprende-una-red-neuronal"
+- q: "¿Qué indica el gradiente?"
+  o: ["Hacia dónde y cuánto cambiar cada peso", "El tiempo", "El color", "La nota"]
+  e: "Como bajar una montaña con niebla, a pasos."
+  ref: "2-cómo-aprende-una-red-neuronal"
+- q: "¿Qué hace un filtro en una red convolucional?"
+  o: ["Recorre la imagen buscando un patrón", "Quita ruido siempre", "La recorta", "La imprime"]
+  e: "El mismo filtro sirve en cualquier zona."
+  ref: "3-redes-convolucionales"
+- q: "Tienes 2.000 filas y 10 columnas. ¿Por dónde empiezas?"
+  o: ["Por un modelo clásico", "Por una red de 50 capas", "Por comprar GPU", "Por un modelo de lenguaje"]
+  e: "Compara y justifica si algo más complejo merece la pena."
+  ref: "5-comparar-con-otros-métodos"
+- q: "¿Qué red usarías para una serie de texto larga?"
+  o: ["Un transformador", "Un perceptrón", "k-medias", "Un árbol"]
+  e: "Presta atención a todas las partes a la vez."
+  ref: "4-elegir-el-modelo-neuronal"
+- q: "¿Cómo compruebas qué ha aprendido una red con imágenes?"
+  o: ["Mirando en qué zonas se fija y en qué falla", "Contando capas", "No se puede", "Por el tamaño"]
+  e: "Alguna red «detectaba lobos» mirando la nieve."
+  ref: "6-reconocer-una-red-entrenada"
+- q: "¿Qué técnica apaga neuronas al azar al entrenar?"
+  o: ["Dropout", "Pooling", "Softmax", "Padding"]
+  e: "Obliga a no depender de unas pocas."
+  ref: "2-cómo-aprende-una-red-neuronal"
+parejas:
+- ["Capa oculta", "Entre entrada y salida"]
+- ["Activación", "Permite curvas y no solo rectas"]
+- ["Época", "Una pasada por los datos"]
+- ["CNN", "Imágenes"]
+- ["Transformador", "Texto, con atención"]
+- ["Softmax", "Convierte en probabilidades"]
+caza:
+  titulo: "Red neuronal en scikit-learn con tres errores"
+  lineas:
+  - ["X_tr, X_te, y_tr, y_te = train_test_split(X, y, random_state=0)"]
+  - ["red = MLPClassifier(hidden_layer_sizes=(64, 32), max_iter=5)", "Con 5 vueltas no le da tiempo a aprender. Avisa de que no converge."]
+  - ["red.fit(X_tr, y_tr)", "Las redes necesitan datos escalados: make_pipeline(StandardScaler(), red)."]
+  - ["print(\"Red:\", red.score(X_te, y_te))"]
+  - ["bosque = RandomForestClassifier(random_state=0).fit(X_tr, y_tr)"]
+  - ["print(\"Bosque:\", bosque.score(X_te, y_te))"]
+  - ["# red 0,962 y bosque 0,960: la red es claramente mejor", "Dos milésimas pueden ser azar. Se comprueba con validación cruzada."]
+  - ["print(confusion_matrix(y_te, red.predict(X_te)))"]

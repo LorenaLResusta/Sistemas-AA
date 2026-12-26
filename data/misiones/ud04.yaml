@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué busca el aprendizaje no supervisado?"
+  o: ["Estructura en los datos sin respuestas dadas", "La nota correcta", "Etiquetas perfectas", "Una recta"]
+  e: "Grupos, rasgos comunes o rarezas."
+  ref: "1-problemas-sin-etiquetas"
+- q: "k-medias da resultados distintos cada vez. ¿Por qué?"
+  o: ["Depende de los centros iniciales", "Está roto", "Faltan nulos", "Por la hora"]
+  e: "Se repite varias veces (`n_init`) y se fija una semilla."
+  ref: "2-k-medias-zonas-de-reparto"
+- q: "¿Qué dibujo muestra cómo se unen los grupos?"
+  o: ["El dendrograma", "El histograma", "El circular", "El mapa"]
+  e: "Cortas a una altura y tienes los grupos."
+  ref: "3-agrupamiento-jerárquico-y-dbscan"
+- q: "¿Cómo marca DBSCAN un punto aislado?"
+  o: ["Como ruido", "Como grupo propio", "Lo borra", "Como centro"]
+  e: "No obliga a que todo pertenezca a un grupo."
+  ref: "3-agrupamiento-jerárquico-y-dbscan"
+- q: "¿Qué mide la silueta?"
+  o: ["Si cada punto encaja en su grupo y está lejos de los otros", "El tamaño", "El tiempo", "El color"]
+  e: "Va de -1 a 1: cuanto más alta, mejor."
+  ref: "6-validar-y-optimizar-un-modelo-no-supervisado"
+- q: "Una anomalía, ¿es siempre un error?"
+  o: ["No: puede ser una fiesta o una avería real", "Sí", "Nunca", "Solo de noche"]
+  e: "Hay que mirarla con quien conoce el servicio."
+  ref: "5-detectar-anomalías"
+- q: "¿Quién decide si los grupos sirven?"
+  o: ["Las personas que los van a usar", "El algoritmo", "La inercia", "Nadie"]
+  e: "Un grupo que no cambia ninguna decisión no sirve."
+  ref: "6-validar-y-optimizar-un-modelo-no-supervisado"
+parejas:
+- ["Centroide", "Centro de un grupo"]
+- ["Inercia", "Distancia a los centros"]
+- ["`eps`", "Radio de vecindad en DBSCAN"]
+- ["Isolation Forest", "Detecta anomalías"]
+- ["Componente", "Dirección con más variación"]
+- ["Residuo", "Real menos esperado"]
+caza:
+  titulo: "Zonas de reparto con tres errores"
+  lineas:
+  - ["X = est[[\"lat\", \"lon\", \"viajes_dia\"]]"]
+  - ["km = KMeans(n_clusters=5, random_state=0)", "Falta n_init=10 para probar varios inicios y quedarse con el mejor."]
+  - ["est[\"zona\"] = km.fit_predict(X)", "Sin escalar, viajes_dia (cientos) manda y la posición no cuenta."]
+  - ["print(est.groupby(\"zona\").size())"]
+  - ["print(silhouette_score(X, est[\"zona\"]))"]
+  - ["for k in range(2, 9):"]
+  - ["    print(k, KMeans(k, n_init=10, random_state=0).fit(X).inertia_)"]
+  - ["# elijo k=8 porque es la que tiene menos inercia", "La inercia baja siempre al aumentar k. Se mira el codo, la silueta y si es útil."]
+  - ["est.plot.scatter(\"lon\", \"lat\", c=\"zona\", cmap=\"tab10\")"]

@@ -1,0 +1,50 @@
+quiz:
+- q: "¿Qué dice el teorema «no hay almuerzo gratis»?"
+  o: ["Ningún algoritmo es el mejor para todo", "La IA es cara", "Hay que pagar licencias", "Los datos son gratis"]
+  e: "Por eso se comparan varios."
+  ref: "1-principios-del-aprendizaje-automático"
+- q: "Los k vecinos más próximos, ¿cómo deciden?"
+  o: ["Miran los ejemplos más parecidos", "Crean reglas", "Calculan una recta", "Al azar"]
+  e: "Dime con quién te pareces y te diré qué eres."
+  ref: "4-técnicas-principales"
+- q: "¿Qué supone naive Bayes?"
+  o: ["Que las características son independientes entre sí", "Que todo es igual", "Que no hay errores", "Que hay dos clases"]
+  e: "Es «ingenuo», pero va muy bien con textos."
+  ref: "4-técnicas-principales"
+- q: "¿Qué recibe un agente de refuerzo tras cada acción?"
+  o: ["Una recompensa y un nuevo estado", "Una etiqueta correcta", "Un gráfico", "Nada"]
+  e: "Aprende a maximizar la recompensa a largo plazo."
+  ref: "5-aprendizaje-por-refuerzo"
+- q: "Diseñas mal la recompensa. ¿Qué hace el agente?"
+  o: ["Encuentra trampas para ganar puntos", "Se apaga", "Lo corrige", "Nada"]
+  e: "Se premia lo que de verdad se quiere."
+  ref: "5-aprendizaje-por-refuerzo"
+- q: "¿Qué tipo de algoritmo es un bosque aleatorio?"
+  o: ["Un conjunto de árboles", "Una red", "Un agrupamiento", "Una regla"]
+  e: "Muchos modelos simples votan."
+  ref: "3-familias-de-algoritmos"
+- q: "¿Qué herramienta usas para empezar con datos en tabla?"
+  o: ["scikit-learn", "Un editor de vídeo", "ROS", "Un navegador"]
+  e: "Los modelos comparten `fit` y `predict`."
+  ref: "6-herramientas-plataformas-y-aplicaciones"
+parejas:
+- ["Supervisado", "Con respuestas"]
+- ["No supervisado", "Sin respuestas"]
+- ["Refuerzo", "Con recompensas"]
+- ["SVM", "Busca el margen más ancho"]
+- ["Boosting", "Cada modelo corrige al anterior"]
+- ["Política", "Qué hace el agente en cada estado"]
+caza:
+  titulo: "Q-learning en Python con tres errores"
+  lineas:
+  - ["Q = np.zeros((n_estados, n_acciones))"]
+  - ["for episodio in range(500):"]
+  - ["    s = entorno.reinicia()"]
+  - ["    fin = False"]
+  - ["    while not fin:"]
+  - ["        a = Q[s].argmax()", "Nunca explora. Con probabilidad épsilon se elige una acción al azar."]
+  - ["        s2, r, fin = entorno.paso(a)"]
+  - ["        objetivo = r + Q[s2].max()", "Falta el factor de descuento: r + gamma * Q[s2].max()."]
+  - ["        Q[s, a] = objetivo", "Olvida lo aprendido antes. Es Q[s, a] += alfa * (objetivo - Q[s, a])."]
+  - ["        s = s2"]
+  - ["print(Q.argmax(axis=1))"]

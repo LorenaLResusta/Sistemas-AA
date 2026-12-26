@@ -13,5 +13,6 @@ Una red neuronal aprende ajustando miles de pesos poco a poco. Programas una red
 |---|---|
 | [Teoría](/ud05-redes-neuronales/ud05-teoria/) | AA frente a aprendizaje profundo, neurona artificial y funciones de activación, capas, función de pérdida, descenso de gradiente, retropropagación, sobreajuste y regularización, redes convolucionales (convolución, agrupación), PyTorch, elegir modelo neuronal, comparar con otros métodos (6 h) |
 | [Prácticas](/ud05-redes-neuronales/ud05-practicas/) | Una red desde cero, la primera red en PyTorch, una CNN para leer dígitos, comparar con otros métodos, reconocer una red entrenada y tarea del proyecto (9 h) |
+| [Juego](/ud05-redes-neuronales/ud05-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 15 horas (6 h de teoría y 9 h de prácticas).

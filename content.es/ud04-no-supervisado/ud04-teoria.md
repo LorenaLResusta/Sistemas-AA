@@ -176,6 +176,9 @@ Para **optimizar** se ajustan los hiperparámetros (*k*, `eps`, `contamination`)
 
 Las **herramientas** son las mismas: scikit-learn para todo lo visto aquí, PyOD para detección de anomalías avanzada, Spark MLlib para grandes volúmenes y plataformas como KNIME u Orange para explorar grupos de forma visual.
 
+> [!TIP]
+> **Ponles nombre a los grupos.** Si no encuentras un nombre claro, como «estaciones de oficina», quizá el grupo no significa nada.
+
 {{< practicas "4.6" >}}
 
 ## Autoevaluación
@@ -206,3 +209,6 @@ Las **herramientas** son las mismas: scikit-learn para todo lo visto aquí, PyOD
   answer: 1
   explain: "Y con validación externa si hay alguna etiqueta parcial."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-no-supervisado/ud04-juego/): quiz, parejas y caza de errores.

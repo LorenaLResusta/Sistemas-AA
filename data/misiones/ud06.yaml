@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué es generalizar?"
+  o: ["Acertar con datos que no se han visto", "Hablar de todo", "Memorizar", "Usar más datos"]
+  e: "Es lo único que importa de verdad."
+  ref: "1-capacidad-de-generalización"
+- q: "¿Qué es el equilibrio entre sesgo y varianza?"
+  o: ["Ni demasiado simple ni demasiado pegado a los datos", "Un tipo de red", "Una ley", "Un gráfico"]
+  e: "Simple: falla siempre igual. Complejo: cambia con cada muestra."
+  ref: "1-capacidad-de-generalización"
+- q: "En la matriz de confusión, ¿qué es un falso negativo?"
+  o: ["Un caso real que el modelo no detecta", "Una falsa alarma", "Un acierto", "Un nulo"]
+  e: "En frenos, es el error peligroso."
+  ref: "3-matriz-de-confusión-y-métricas"
+- q: "¿Cuándo prefieres precisión?"
+  o: ["Cuando una falsa alarma sale cara", "Cuando perder un caso es grave", "Siempre", "Nunca"]
+  e: "Por ejemplo, bloquear cuentas por fraude."
+  ref: "3-matriz-de-confusión-y-métricas"
+- q: "Los datos no caben en memoria. ¿Qué haces?"
+  o: ["Procesar por partes o usar un clúster", "Borrar la mitad", "Rendirte", "Usar otra fuente de letra"]
+  e: "Prueba antes con una muestra."
+  ref: "5-grandes-volúmenes-de-datos"
+- q: "¿Qué más cuenta al elegir modelo, además del acierto?"
+  o: ["Tiempo, memoria, coste y explicación", "El nombre", "La moda", "Nada"]
+  e: "Uno un 1 % peor y diez veces más rápido puede ser mejor."
+  ref: "4-conveniencia-de-los-algoritmos-y-principios-de-la-computación"
+- q: "El doble de datos tarda cuatro veces más. ¿Qué crecimiento es?"
+  o: ["Cuadrático", "Lineal", "Constante", "Logarítmico"]
+  e: "Con 100 veces más datos, 10.000 veces más tiempo."
+  ref: "4-conveniencia-de-los-algoritmos-y-principios-de-la-computación"
+parejas:
+- ["Sesgo", "Error por ser demasiado simple"]
+- ["Varianza", "Error por depender mucho de la muestra"]
+- ["Curva de aprendizaje", "Error según la cantidad de datos"]
+- ["F1", "Media entre precisión y recall"]
+- ["`partial_fit`", "Entrena por partes"]
+- ["Curva ROC", "Compara umbrales"]
+caza:
+  titulo: "Informe de calidad con tres errores"
+  lineas:
+  - ["Tarea: avisar de estaciones que se van a vaciar (5 % de los casos)"]
+  - ["Test: 10.000 horas, 500 positivas"]
+  - ["Aciertos positivos: 300 · Falsas alarmas: 100"]
+  - ["No detectadas: 200"]
+  - ["Exactitud: 97 %, así que el modelo es excelente", "Decir siempre «no» daría un 95 %. Se deja escapar el 40 % de los casos."]
+  - ["Precisión: 300 / 400 = 75 %"]
+  - ["Recall: 300 / 400 = 75 %", "Es 300 / 500 = 60 %: se divide entre los positivos reales."]
+  - ["Validación cruzada: F1 0,66 ± 0,02"]
+  - ["Evaluado con las mismas horas del entrenamiento, para tener más datos", "Eso mide la memoria. Se usan horas nuevas."]

@@ -118,6 +118,9 @@ Hay que **escalar** las variables antes, porque si no la temperatura (de 0 a 35)
 
 Las redes neuronales aprenden ajustando los pesos de muchas neuronas artificiales conectadas en capas. Son la técnica más potente con imágenes, sonido y texto, y la base del aprendizaje profundo. Las estudiarás a fondo en la unidad 5.
 
+> [!TIP]
+> **Explica el algoritmo con una comparación.** Vecinos: «dime con quién andas». Árbol: «quién es quién». Bosque: «pregunta a cien personas». Si puedes explicarlo así, lo has entendido.
+
 {{< practicas "2.4" >}}
 
 ## 5. Aprendizaje por refuerzo
@@ -226,3 +229,6 @@ El agente ha descubierto él solo una política tan buena como la que escribirí
   answer: 1
   explain: "PyTorch y TensorFlow son las bibliotecas de aprendizaje profundo más usadas."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-sistemas-aa/ud02-juego/): quiz, parejas y caza de errores.
