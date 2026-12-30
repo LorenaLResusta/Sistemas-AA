@@ -64,6 +64,8 @@ Entre medias hay variantes: el **semisupervisado** usa pocas etiquetas y muchos 
 
 La diferencia práctica más importante es **cuánto cuesta conseguir la señal**: las etiquetas suelen ser caras (alguien tiene que ponerlas), los datos sin etiqueta son baratos y el refuerzo necesita un entorno donde equivocarse sin consecuencias, normalmente un simulador.
 
+{{< ilustra id="ud05-clasificar-predecir" alt="Regresión: predecir un número, la recta que pasa entre los puntos. Clasificación: predecir una clase, la línea que separa dos grupos." pie="¿La respuesta es un número o una categoría?" >}}
+
 {{< practicas "2.2" >}}
 
 ## 3. Familias de algoritmos
@@ -99,6 +101,8 @@ print(export_text(arbol, feature_names=X))
 
 Nadie le ha dicho que los fines de semana y agosto hay menos viajes: lo ha **inducido** de los datos. Acierta el 81,5 % de los días de octubre a diciembre; los fallos son sobre todo festivos que no conoce.
 
+{{< ilustra id="ud02-arbol" alt="Árbol de decisión para saber si habrá bicis libres. Primero pregunta si llueve: si sí, habrá bicis. Si no, pregunta si es hora punta: si sí, no habrá; si no, habrá." pie="Se empieza arriba y cada respuesta lleva a una rama." >}}
+
 ### Razonamiento basado en casos
 
 El **{{< g "rbc" "razonamiento basado en casos" >}}** resuelve un problema nuevo buscando los casos pasados más parecidos y adaptando su solución, como hace un técnico con experiencia. Su forma más sencilla es el algoritmo de los **k vecinos más cercanos**:
@@ -113,6 +117,8 @@ casos.predict(nuevo)          # 228 viajes: la media de los 5 sábados y domingo
 ```
 
 Hay que **escalar** las variables antes, porque si no la temperatura (de 0 a 35) pesaría mucho más que el fin de semana (0 o 1) al medir distancias. Con este método, el error en octubre-diciembre es de 41,5 viajes por día, frente a 53,9 si se predice siempre la media. Su gran ventaja es que **explica** la predicción enseñando los casos en los que se basa.
+
+{{< ilustra id="ud02-vecinos" alt="k vecinos: para clasificar el punto nuevo se miran los cinco casos más cercanos. Tres son azules y dos naranjas, así que se decide azul." pie="Los cinco más parecidos votan: 3 a 2, azul." >}}
 
 ### Redes neuronales
 

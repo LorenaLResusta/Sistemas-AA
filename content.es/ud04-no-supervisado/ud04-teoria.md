@@ -35,6 +35,8 @@ BiciTuria tiene cuatro furgonetas y 60 estaciones. ¿Qué estaciones atiende cad
 
 Sin etiquetas no hay un «acierto» que medir. Por eso el resultado de un modelo no supervisado se valora con **medidas internas** (lo compactos y separados que son los grupos), con su **estabilidad** (si sale lo mismo con otros datos) y, sobre todo, con su **utilidad**: si las zonas sirven para repartir el trabajo de las furgonetas.
 
+{{< ilustra id="ud05-grupos" alt="Los mismos puntos antes y después. Antes no llevan etiqueta. Después el algoritmo ha encontrado tres grupos, pero el nombre de cada grupo lo pone una persona." pie="El algoritmo hace los grupos; el nombre lo pone una persona." >}}
+
 {{< practicas "4.1" >}}
 
 ## 2. k-medias: zonas de reparto
@@ -45,6 +47,8 @@ Sin etiquetas no hay un «acierto» que medir. Por eso el resultado de un modelo
 2. Asigna cada punto al centro más cercano.
 3. Mueve cada centro a la media de sus puntos.
 4. Repite 2 y 3 hasta que los centros no se muevan.
+
+{{< ilustra id="ud04-kmedias" alt="k-medias en tres pasos. Uno, se ponen centros al azar. Dos, cada punto se va con el centro más cercano. Tres, el centro se mueve a la media de sus puntos. Se repite hasta que no cambia nada." pie="Asignar y mover, asignar y mover, hasta que nada cambia." >}}
 
 {{< animacion titulo="Cómo trabaja k-medias" alto="260" >}}
 nodos:
@@ -130,6 +134,8 @@ dias = v.assign(dia=v.inicio.dt.date, h=v.inicio.dt.hour).pivot_table(
 pca = PCA(5).fit(dias)
 pca.explained_variance_ratio_      # 0,508 · 0,056 · 0,050 · 0,044 · 0,039
 ```
+
+{{< ilustra id="ud04-pca" alt="Nube de puntos alargada. El primer componente es la dirección en la que los puntos más se separan; el segundo, perpendicular, apenas aporta. Guardando solo el primero se pierde poco." pie="La flecha larga guarda casi toda la información." >}}
 
 La primera componente recoge el **50,8 %** de la variación y su correlación con el total de viajes del día es de 0,995: es el **volumen del día**. Sus pesos siguen la forma de la demanda, con máximos a las 8 y a las 19. Las demás componentes explican un 5 % cada una y son prácticamente ruido. Conclusión: en estos datos los días se diferencian en **cuánta** gente viaja, no en **cuándo**. Con un solo número se resume casi todo lo que distingue a un día de otro.
 

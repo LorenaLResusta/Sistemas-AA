@@ -112,6 +112,8 @@ La **barrera** entre la IA en general y el **{{< g "aprendizaje_automatico" "apr
 
 Muchos sistemas reales combinan las dos cosas: un modelo aprendido predice y unas reglas escritas por personas deciden qué hacer con la predicción o lo frenan si propone algo absurdo.
 
+{{< ilustra id="ud04-clasico-profundo" alt="En el aprendizaje clásico una persona elige qué medir, por ejemplo el número de ruedas, y el algoritmo decide con eso. En el profundo la red recibe la imagen entera y aprende sola qué mirar." pie="La diferencia: quién decide en qué fijarse." >}}
+
 {{< practicas "1.3" >}}
 
 ## 4. Qué problemas resuelve cada tipo

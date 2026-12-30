@@ -49,6 +49,8 @@ Con poca profundidad falla en los dos conjuntos (subajuste). A partir de 8, el e
 
 La **{{< g "curva_aprendizaje" "curva de aprendizaje" >}}** mira la otra dimensión: qué pasa al añadir datos. Con el potenciado de árboles entrenado con las últimas 500, 1 000, 2 000, 4 000 y 6 384 horas, el error en validación baja de 3,26 a 3,08, 2,93, 2,81 y 2,73. Sigue bajando al final: **más datos** (otro año) probablemente ayudarían. Si la curva se hubiera aplanado, solo ayudarían mejores variables o un modelo distinto.
 
+{{< ilustra id="ud06-ajuste" alt="Los mismos puntos con tres modelos. Una recta se queda corta, subajuste. Una curva suave sigue la tendencia. Una línea que pasa por todos los puntos ha memorizado el ruido, sobreajuste." pie="El del medio falla un poco aquí, pero acierta con datos nuevos." >}}
+
 {{< practicas "6.1" >}}
 
 ## 2. Test y validación
@@ -89,6 +91,8 @@ En la práctica, la métrica debe reflejar el **coste real de cada error**. Si n
 
 > [!WARNING]
 > **Error típico:** presumir de exactitud con clases desequilibradas. Si solo falla el 5 %, decir siempre «todo bien» acierta el 95 %.
+
+{{< ilustra id="ud06-confusion" alt="Matriz de confusión de 100 avisos. 40 averías reales detectadas, 10 averías que se escaparon, 5 falsas alarmas y 45 sin avería bien descartadas. Precisión, 40 de 45. Exhaustividad, 40 de 50." pie="Lo verde son aciertos. Precisión mira la columna; exhaustividad, la fila." >}}
 
 {{< practicas "6.3" >}}
 
