@@ -57,6 +57,8 @@ Los datos se dividen en tres partes con funciones distintas:
 | **{{< g "validacion" "Validación" >}}** | Comparar modelos y elegir hiperparámetros | Octubre (744 horas) |
 | **{{< g "test" "Test" >}}** | Estimar el rendimiento real, una sola vez, al final | Noviembre y diciembre (1 464 horas) |
 
+{{< ilustra id="ud03-particion" alt="Los datos se reparten en tres: el 70 por ciento para entrenar, el 15 para validar, que sirve para elegir, y el 15 para el test, que se usa una sola vez al final." pie="El test se guarda y se abre una sola vez, al final." >}}
+
 En datos que no dependen del tiempo se reparte al azar (`train_test_split`). Pero con series temporales, mezclar es hacer trampa: el modelo vería el martes para predecir el lunes. La división tiene que ser **cronológica**, y la validación cruzada también (`TimeSeriesSplit`, que entrena siempre con el pasado y valida con el bloque siguiente).
 
 {{< animacion titulo="Las fases del aprendizaje supervisado" alto="230" >}}

@@ -45,6 +45,8 @@ Una **neurona artificial** calcula una suma ponderada de sus entradas más un se
 
 *salida = f(w₁·x₁ + w₂·x₂ + … + b)*
 
+{{< ilustra id="ud05-descenso" alt="Descenso del gradiente: el error es un valle y la red está en una ladera. En cada paso baja un poco hacia el fondo. Si los pasos son demasiado grandes, salta de un lado a otro." pie="Cada paso baja un poco; con pasos demasiado grandes no llega." >}}
+
 | Activación | Fórmula | Uso |
 |---|---|---|
 | ReLU | máx(0, z) | Capas ocultas: simple y rápida |
@@ -110,6 +112,8 @@ La pérdida baja de 0,67 a 0,12 en 100 épocas y a 0,0009 en 5 000, y las salida
 
 Las redes tienen muchos parámetros y pueden memorizar. Las defensas habituales son: separar validación y vigilarla (**parada temprana**), **regularización L2** (penalizar pesos grandes), **dropout** (apagar neuronas al azar durante el entrenamiento) y **aumento de datos** (girar o desplazar un poco las imágenes).
 
+{{< ilustra id="ud05-epocas" alt="Error según las épocas. El de entrenamiento baja siempre. El de validación baja y a partir de un punto vuelve a subir: ahí empieza el sobreajuste y ahí conviene parar." pie="Donde la línea naranja empieza a subir, la red ya está memorizando." >}}
+
 {{< practicas "5.2" >}}
 
 ## 3. Redes convolucionales
@@ -119,6 +123,8 @@ Una red normal trata cada píxel por separado: si el 7 se desplaza un píxel, pa
 - **Capas de convolución**: cada filtro produce un mapa que dice dónde aparece su patrón.
 - **Capas de agrupación** (*pooling*): reducen el tamaño quedándose con el valor máximo de cada zona, lo que da tolerancia a pequeños desplazamientos.
 - **Capas densas finales**: combinan los patrones encontrados para decidir la clase.
+
+{{< ilustra id="ud05-cnn" alt="Red convolucional: de la foto, los primeros filtros sacan bordes, los siguientes formas como círculos, los siguientes partes como ruedas, y al final se decide que es una bici." pie="De los bordes a las formas y de las formas al objeto." >}}
 
 Las primeras capas aprenden bordes; las siguientes, trazos y curvas; las últimas, formas completas.
 
